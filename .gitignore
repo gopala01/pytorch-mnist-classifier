@@ -1,0 +1,5 @@
+MNIST/
+*.pt
+*.pth
+
+.DS_Store
