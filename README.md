@@ -25,5 +25,5 @@ It covers the essential components of deep learning with PyTorch, including:
 git clone https://github.com/gopala01/pytorch-mnist-classifier.git
 cd pytorch-mnist-classifier
 pip install -r requirements.txt
-python main.py
+python train.py
 ```
